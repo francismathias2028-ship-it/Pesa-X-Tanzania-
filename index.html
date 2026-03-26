@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PESA-X TANZANIA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+
+<h1>PESA-X TANZANIA</h1>
+
+<div class="progress"><div id="progressBar"></div></div>
+
+<!-- STEP 1 -->
+<div class="step active" id="step1">
+<h2>Chagua Mkopo</h2>
+
+<label>Kiasi cha Mkopo</label>
+<input type="range" id="amount" min="10000" max="1000000" step="10000" value="100000">
+<h3 id="amountValue"></h3>
+
+<label>Muda wa Marejesho</label>
+<select id="months">
+  <option value="3">Miezi 3 (6%)</option>
+  <option value="6">Miezi 6 (8%)</option>
+  <option value="12">Miezi 12 (14%)</option>
+</select>
+
+<div class="card">
+  <p>Akiba (15%): <b id="akiba"></b></p>
+  <p>Utapokea: <b id="receive"></b></p>
+  <p>Jumla ya Marejesho: <b id="repay"></b></p>
+</div>
+
+<button onclick="nextStep(2)">ENDELEA</button>
+</div>
+
+<!-- STEP 2 -->
+<div class="step" id="step2">
+<h2>Maelezo Binafsi</h2>
+
+
+<input type="text" id="name" placeholder="Jina lako kamili" required>
+<input type="tel" id="phone" placeholder="2557XXXXXXXX" required>
+<input type="text" id="name" placeholder="Mkoa wako" required>
+<input type="text" id="name" placeholder="wilaya/Kata/Kitongoji" required>
+<input type="text" id="name" placeholder="Jina la mtaa unaoishi" required>
+<input type="text" id="name" placeholder="Unafanya kazi gani" required>
+<input type="number" id="number" placeholder="Namba ya mtu wako wa karibu" required>
+<input type="number" id="id" placeholder="Namba ya NIDA" required>
+
+<button onclick="validateStep2()">WASILISHA OMBI</button>
+</div>
+
+<!-- STEP 3 PROCESS -->
+<div class="step" id="step3">
+<h2>Inachakata...</h2>
+<div class="loader"></div>
+<p id="processText"></p>
+</div>
+
+<!-- STEP 4 SCORE -->
+<div class="step" id="step4">
+<h2>Credit Score</h2>
+<h1 id="score"></h1>
+<button onclick="nextStep(5)">ENDELEA</button>
+</div>
+
+<!-- STEP 5 AGREEMENT -->
+<div class="step" id="step5">
+<h2>Mkataba</h2>
+<p>Unakubali masharti ya mkopo.Mikopo yetu inatolewa kwa watanzania wote wenye kitambulisho kimojawapo kati ya kitambulisho cha Taifa, kitambulisho cha mpiga kura au leseni ya udereva. Haijalishi kazi anayofanya mteja wala kipato chake.Tafadhali uwe na picha mojawapo kati ya hizi</p>
+<button onclick="approveLoan()">NAKUBALI</button>
+</div>
+
+<!-- STEP 6 APPROVED -->
+<div class="step" id="step6">
+<h2>🎉 Hongera!</h2>
+<p id="approvedAmount"></p>
+<button onclick="goWhatsApp()">POKEA FEDHA</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

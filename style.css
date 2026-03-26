@@ -1,0 +1,58 @@
+body {
+  font-family: Arial;
+  background: #0b3d2e;
+  color: white;
+}
+
+.container {
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+}
+
+.step { display: none; }
+.step.active { display: block; }
+
+input, select, button {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  background: #00ff9d;
+  font-weight: bold;
+}
+
+.card {
+  background: #124d3b;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.progress {
+  height: 6px;
+  background: #ccc;
+  margin-bottom: 15px;
+}
+#progressBar {
+  height: 100%;
+  width: 10%;
+  background: #00ff9d;
+}
+
+/* Loader */
+.loader {
+  border: 5px solid #ccc;
+  border-top: 5px solid #00ff9d;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  margin: auto;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
